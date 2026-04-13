@@ -20,6 +20,7 @@ This project is an AI-powered Business Intelligence system designed for retail a
 
 ## Project Structure
 AI_Driven_Business_Intelligent_System/
+AI_Driven_Business_Intelligent_System/
 │
 ├── app.py
 ├── train_model.py
@@ -27,22 +28,22 @@ AI_Driven_Business_Intelligent_System/
 ├── README.md
 │
 ├── data/
-│ └── retail_data.csv
+│   └── retail_data.csv
 │
 ├── models/
-│ └── demand_forecasting_model.pkl
+│   └── demand_forecasting_model.pkl
 │
 ├── pages/
-│ ├── Sales_Dashboard.py
-│ ├── Customer_Insights.py
-│ ├── Demand_Forecasting.py
-│ ├── Recommendations.py
-│ └── Inventory.py
+│   ├── Sales_Dashboard.py
+│   ├── Customer_Insights.py
+│   ├── Demand_Forecasting.py
+│   ├── Recommendations.py
+│   └── Inventory.py
 │
 └── utils/
-├── preprocess.py
-├── charts.py
-└── model_loader.py
+    ├── preprocess.py
+    ├── charts.py
+    └── model_loader.py
 
 
 ## Setup Instructions
